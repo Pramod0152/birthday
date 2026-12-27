@@ -8,7 +8,7 @@ export default function MusicToggle(){
   }
   return <div className="fixed top-3 right-3 z-30 flex items-center gap-2">
     {msg&&<span role="status" className="rounded bg-white px-2 py-1 text-xs">{msg}</span>}
-    <audio ref={ref} src="/audio/song.mp3" loop preload="none"/>
+    <audio ref={ref} src={`${import.meta.env.BASE_URL}audio/song.mp3`} loop preload="none"/>
     <button onClick={toggle} aria-label={on?'Pause music':'Play music'} className="rounded-full bg-wine p-3 text-cream"><Disc3 className={on?'animate-spin':''}/></button>
   </div>
 }

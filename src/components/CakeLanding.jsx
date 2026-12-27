@@ -95,7 +95,7 @@ export default function CakeLanding({ go }) {
       {/* Multiply drops the photo's white backdrop into the page colour.
           The blend mode must stay on the animated element itself. */}
       <motion.img
-        src="/images/girl_image.jpg"
+        src={`${import.meta.env.BASE_URL}images/girl_image.jpg`}
         alt={data.fullName}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

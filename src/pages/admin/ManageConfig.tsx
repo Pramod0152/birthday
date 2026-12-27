@@ -117,7 +117,7 @@ export default function ManageConfig() {
           <nav className="flex gap-4 text-sm font-bold text-wine">
             <Link to="/admin/gallery">Photos</Link>
             {/* A full page load, so the site picks up the saved text. */}
-            <a href="/">View site</a>
+            <a href={import.meta.env.BASE_URL}>View site</a>
           </nav>
         </header>
 
