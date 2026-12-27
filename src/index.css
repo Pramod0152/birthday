@@ -1,0 +1,39 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply font-sans text-ink;background:#0E1320}
+:focus-visible{outline:3px solid #E5989B;outline-offset:3px}
+.btn{@apply rounded-full px-6 py-3 font-bold bg-wine text-cream transition hover:scale-105}
+.paper{background-color:#FAF6F0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.08'/%3E%3C/svg%3E")}
+.star{position:absolute;width:3px;height:3px;border-radius:9px;background:#fff;animation:twinkle 3s infinite}
+@keyframes twinkle{50%{opacity:.15}}
+.heart-rise{position:absolute;bottom:-40px;opacity:0;animation:heart-rise linear infinite}
+@keyframes heart-rise{0%{transform:translate(0,0) rotate(-12deg);opacity:0}12%{opacity:.75}50%{transform:translate(18px,-52vh) rotate(12deg)}85%{opacity:.5}100%{transform:translate(-8px,-108vh) rotate(-12deg);opacity:0}}
+.letter-body p{margin-bottom:1rem;min-height:1em}
+.letter-body ul,.letter-body ol{margin:0 0 1rem 1.4rem;list-style:disc}
+.letter-body ol{list-style:decimal}
+.letter-body li p{margin-bottom:.25rem}
+.letter-body h1,.letter-body h2,.letter-body h3{@apply mb-3 font-display text-xl text-wine}
+.letter-body a{text-decoration:underline}
+.drop-cap>p:first-child::first-letter{@apply float-left mr-2 font-display text-5xl leading-none text-wine}
+.p3{transform-style:preserve-3d}
+.abs{position:absolute}
+.flame{position:absolute;left:5px;top:-26px;width:14px;height:24px;border-radius:50% 50% 45% 45%/65% 65% 35% 35%;background:radial-gradient(at 50% 75%,#fff,#F4C95D 45%,#e8743b);box-shadow:0 0 30px 12px #f4c95d77;animation:flick .25s infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.12) rotate(4deg)}}
+.smoke{position:absolute;left:6px;top:-14px;width:12px;height:12px;border-radius:9px;background:#cfd3dc;filter:blur(4px);animation:smoke 1.2s forwards}
+@keyframes smoke{to{transform:translate(8px,-60px) scale(2.5);opacity:0}}
+.tape{position:absolute;top:-10px;width:64px;height:22px;background:#d6c2a5aa;z-index:2}
+.face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+@media(hover:hover){.cap{opacity:0;transition:.3s}.group:hover .cap,.group:focus-visible .cap{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.room{background:radial-gradient(circle at 50% 45%,#f4c95d40,transparent 55%),repeating-linear-gradient(90deg,#1b2238 0 38px,#161c30 38px 76px)}
+.floor{position:absolute;inset:auto 0 0;height:18%;background:repeating-linear-gradient(90deg,#4a2f2a 0 70px,#3e2724 70px 72px);border-top:6px solid #2a1a19}
+.curtain{position:absolute;top:0;bottom:12%;width:9%;background:repeating-linear-gradient(90deg,#7A2E38 0 10px,#57202a 18px,#7A2E38 26px);border-radius:0 0 90% 0}
+.streamer{position:absolute;top:0;width:12px;transform-origin:top;background:repeating-linear-gradient(160deg,currentColor 0 10px,transparent 10px 18px);animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.fall{position:absolute;top:-20px;width:8px;height:12px;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(720deg)}}
+.bulb{width:9px;height:13px;border-radius:9px;background:currentColor;box-shadow:0 0 14px 4px currentColor;animation:twinkle 1.6s infinite}
+.flag{width:32px;height:40px;padding-top:4px;text-align:center;font:700 18px Fraunces,serif;color:#0E1320;clip-path:polygon(0 0,100% 0,50% 100%)}
+.balloon{position:absolute;z-index:10;width:clamp(48px,12vw,86px);aspect-ratio:4/5;border-radius:50% 50% 50% 50%/45% 45% 55% 55%;animation:float 4s ease-in-out infinite alternate}
+.balloon::after{content:'';position:absolute;top:100%;left:50%;width:1px;height:80px;background:currentColor}
+@keyframes float{to{transform:translateY(-18px) rotate(4deg)}}
+.cloth{height:40px;margin:-4px 16px 0;background:repeating-linear-gradient(90deg,#FAF6F0 0 24px,#E8C4C4 24px 48px);clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,84% 70%,76% 100%,68% 70%,60% 100%,52% 70%,44% 100%,36% 70%,28% 100%,20% 70%,12% 100%,4% 70%,0 90%)}
